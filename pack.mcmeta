@@ -1,9 +1,9 @@
 {
   "pack": {
-    "pack_format": 94,
-    "supported_formats": [1, 94],
+    "pack_format": 97,
+    "supported_formats": [1, 97],
     "min_format": 1,
-    "max_format": 94,
+    "max_format": 97,
     "description": "This pack removes the pumpkin blur from minecraft"
   }
 }
