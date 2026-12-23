@@ -3,30 +3,23 @@
 [![CurseForge Downloads](https://img.shields.io/curseforge/dt/338831?logo=curseforge&label=CurseForge&color=F16436)](https://www.curseforge.com/minecraft/texture-packs/no-more-pumpkin-blur-pack)
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/no-more-pumpkin-blur?logo=modrinth&label=Modrinth&color=1BD96A)](https://modrinth.com/resourcepack/no-more-pumpkin-blur)
 
-A Minecraft resource pack that removes the pumpkin blur overlay when wearing a carved pumpkin.
+Wearing a carved pumpkin in Minecraft keeps Endermen calm. It also covers most of your screen. This resource pack fixes that second part.
 
-If you like wearing pumpkins but hate the screen blur, this pack is for you.
+It swaps the pumpkin overlay for a transparent one, so you can wear the pumpkin and still see where you're going. Nothing else in the game changes.
 
-## Downloads
+## Install
 
-- [CurseForge](https://www.curseforge.com/minecraft/texture-packs/no-more-pumpkin-blur-pack)
-- [Modrinth](https://modrinth.com/resourcepack/no-more-pumpkin-blur)
+1. Download the pack from [Modrinth](https://modrinth.com/resourcepack/no-more-pumpkin-blur) or [CurseForge](https://www.curseforge.com/minecraft/texture-packs/no-more-pumpkin-blur-pack).
+2. Drop the zip into your `resourcepacks` folder.
+3. Turn it on in **Options → Resource Packs**.
 
-## Installation
-
-1. Download the pack from Modrinth, CurseForge, or clone this repository.
-2. Place the zip (or folder) in your Minecraft `resourcepacks` directory.
-3. Enable **No More Pumpkin Blur** in Options → Resource Packs.
+If another pack also changes the pumpkin overlay, put this one above it.
 
 ## Compatibility
 
-This pack only replaces a single texture (`assets/minecraft/textures/misc/pumpkinblur.png`). As long as Mojang does not rename or move that file, every version of the pack should work on every Minecraft version; even if the pack format number does not match the game version.
+Works on Minecraft 1.6.1 and up. `pack.mcmeta` currently covers pack formats **1-104** (Minecraft 1.6.1 through 26.4.1).
 
-Current `pack.mcmeta` declares support for pack formats **1-104** (Minecraft 1.6.1 through 26.4.1).
-
-## How it works
-
-The pack ships a transparent `pumpkinblur.png` so the overlay is invisible when a pumpkin is worn. Nothing else in the game is changed.
+If the game says the pack was made for a different version, it should still work fine. It only replaces one file, `assets/minecraft/textures/misc/pumpkinblur.png`, so it'll keep working unless Mojang renames or moves it.
 
 ## Support (totally optional)
 
